@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Ripple Mill</title><desc id="desc">Ripple Mill studio cover with a warm paper field, black type and a small rust-colored mark.</desc>
+<rect width="1200" height="360" fill="#F4F1EA"/>
+<path d="M64 72H1136M64 291H1136" stroke="#CFC8BA" stroke-width="2"/>
+<rect x="64" y="38" width="10" height="10" fill="#B4432C"/>
+<text x="89" y="48" fill="#5A5A5A" font-family="monospace" font-size="20" letter-spacing="2">RM / STUDIO</text>
+<text x="64" y="196" fill="#141414" font-family="Inter,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="19">RIPPLE MILL</text>
+<text x="66" y="244" fill="#3D3D3D" font-family="Inter,Arial,sans-serif" font-size="26">Brand identity, websites, and practical operations</text>
+<g fill="none" stroke="#141414" stroke-width="1.4">
+<circle cx="986" cy="181" r="27"/><circle cx="986" cy="181" r="39"/><circle cx="986" cy="181" r="51"/><circle cx="986" cy="181" r="63"/><circle cx="986" cy="181" r="75"/><circle cx="986" cy="181" r="87"/><circle cx="986" cy="181" r="99"/>
+</g><circle cx="986" cy="181" r="6" fill="#B4432C"/>
+<text x="64" y="324" fill="#5A5A5A" font-family="monospace" font-size="17" letter-spacing="1.2">OWNER-OPERATED / IN WRITING</text>
+</svg>
